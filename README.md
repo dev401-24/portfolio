@@ -18,8 +18,8 @@
 ## 🔗 Profiles & Contact Links
 
 - **🚀 Live Website (Vercel):** [https://portfolio-durgesh401td-rgb.vercel.app/](https://portfolio-durgesh401td-rgb.vercel.app/)
-- **🐙 GitHub Profile:** [https://github.com/durgesh401td-rgb](https://github.com/durgesh401td-rgb)
-- **💼 LinkedIn Profile:** [https://www.linkedin.com/in/durgesh-sonar-441231389/](https://www.linkedin.com/in/durgesh-sonar-441231389/)
+- **🐙 GitHub Profile:** [https://github.com/dev401-24](https://github.com/dev401-24)
+- **💼 LinkedIn Profile:** [https://www.linkedin.com/in/dev-sonar-a32974453?utm_source=share_via&utm_content=profile&utm_medium=member_android](https://www.linkedin.com/in/dev-sonar-a32974453?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 - **📧 Email:** [durgesh401td@gmail.com](mailto:durgesh401td@gmail.com)
 - **📄 Download CV:** [`assets/resume.pdf`](assets/resume.pdf) | [View Printable Resume Webpage](resume.html)
 
@@ -53,25 +53,28 @@ Crafted with a high-contrast brutalist-editorial visual system (`#080808` obsidi
 | **Web &amp; 3D Graphics** | HTML5 Semantic Markup, CSS3 Modern Layouts, Three.js, WebGL |
 | **IoT &amp; Hardware** | ESP8266, Arduino ATmega, HC-SR04 Ultrasonic, LDR, Soil Sensors |
 | **Developer Tools** | VS Code, MSYS2, Git &amp; GitHub, Google Apps Script |
-| **Business &amp; Operations** | Business Analytics (MyCaptain Certified), Fast-Paced Logistics (Blinkit) |
+| **Data Analyst Skills (Nov 2026)** | Data Analytics with Python (MyCaptain · Completed Nov 2026), EDA, Pandas, Matplotlib, Seaborn, Executive BI |
+| **Business &amp; Operations** | Business Analytics (MyCaptain · Jan 2026), Fast-Paced Logistics (Blinkit) |
 
 ---
 
-## 🚀 Projects Showcase (7 Verified Projects)
+## 🚀 Projects Showcase (8 Verified Projects)
 
-1. **AI Voice Assistant — "Aura"** *(Python, Google Gemini API, ReAct Loop)*
-   - Autonomous desktop voice assistant reasoning dynamically through multi-step desktop tasks and Windows automation.
-2. **Smart Plant Monitoring System using IoT** *(ESP8266, C++, Soil Probes, DHT11)*
+1. **APEX — Personal AI Assistant** *(Python 3.12, PySide6, Google Gemini, SQLite, SAPI5, DPAPI)*
+   - Privacy-first local desktop AI assistant featuring async streaming workers, long-term Memory Vault, native Windows voice synthesis, and 28 passing pytest tests.
+2. **AI Voice Assistant — "Aura"** *(Incomplete / Under Development — Python, Gemini API, ReAct Loop)*
+   - Experimental autonomous desktop voice prototype whose learnings shaped APEX.
+3. **Smart Plant Monitoring System using IoT** *(ESP8266, C++, Soil Probes, DHT11)*
    - Automated plant telemetry station tracking soil moisture, temperature, and ambient humidity with automated alerts.
-3. **IoT Smart Lighting &amp; Distance Alert System** *(ESP8266, HC-SR04, LDR)*
+4. **IoT Smart Lighting &amp; Distance Alert System** *(ESP8266, HC-SR04, LDR)*
    - Ambient light-sensing and proximity detection unit providing automated illumination and distance hazard warnings.
-4. **SmartTrack — Expense &amp; Investment Tracker** *(JavaScript, Apps Script, Sheets API)*
+5. **SmartTrack — Expense &amp; Investment Tracker** *(JavaScript, Apps Script, Sheets API)*
    - Personal finance and wealth forecasting dashboard persisting directly into Google Sheets via serverless endpoints.
-5. **AI Resume Builder** *(HTML5, CSS3, JavaScript, Print CSS)*
+6. **AI Resume Builder** *(HTML5, CSS3, JavaScript, Print CSS)*
    - Responsive web tool formatting input details into pixel-perfect, ATS-friendly resumes with 1-click PDF printing.
-6. **Distance Measurement System** *(C++, Arduino, ESP8266, Ultrasonic)*
+7. **Distance Measurement System** *(C++, Arduino, ESP8266, Ultrasonic)*
    - Millimeter-precision distance sensor instrument with local I2C display and wireless Wi-Fi telemetry bridge.
-7. **Gesture-Controlled 3D Car Racing Game** *(JavaScript, Three.js, MediaPipe)*
+8. **Gesture-Controlled 3D Car Racing Game** *(JavaScript, Three.js, MediaPipe)*
    - WebGL arcade racing game powered by real-time webcam hand tracking without physical controllers.
 
 ---
@@ -100,7 +103,7 @@ Crafted with a high-contrast brutalist-editorial visual system (`#080808` obsidi
 
 ```bash
 # Clone the repository
-git clone https://github.com/durgesh401td-rgb/portfolio.git
+git clone https://github.com/dev401-24/portfolio.git
 cd portfolio
 
 # Open index.html in any modern web browser or start a local server

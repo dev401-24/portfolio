@@ -1056,6 +1056,12 @@ a:hover .arrow {
   background: var(--orange);
 }
 
+.status.incomplete {
+  background: transparent;
+  color: var(--silver);
+  border: 1px solid var(--border-strong);
+}
+
 .project-year-tag {
   position: absolute;
   bottom: 20px;
@@ -1075,7 +1081,27 @@ a:hover .arrow {
 
 /* Generative CSS Editorial Artworks (Zero stock photos) */
 
-/* 01: Aura AI Voice Assistant — Sonic Neural Rings */
+/* 01: APEX — Geometric Core & Orbit Visualizer */
+.apex .project-visual {
+  background:
+    radial-gradient(circle at 50% 48%, rgba(255, 107, 36, 0.28) 0%, rgba(22, 139, 255, 0.14) 22%, transparent 55%),
+    radial-gradient(circle at 50% 48%, transparent 25%, rgba(191, 195, 199, 0.22) 25.3%, transparent 26%),
+    radial-gradient(circle at 50% 48%, transparent 37%, rgba(255, 107, 36, 0.35) 37.3%, transparent 38%),
+    linear-gradient(145deg, #080b12, #111827 55%, #08080a);
+}
+.apex .project-visual::after {
+  content: 'A';
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -52%);
+  font: 800 clamp(5rem, 11vw, 8.5rem) var(--font-sans);
+  color: transparent;
+  -webkit-text-stroke: 1.5px var(--silver);
+  text-shadow: 0 0 36px rgba(255, 107, 36, 0.45);
+}
+
+/* 02: Aura AI Voice Assistant — Sonic Neural Rings */
 .aura .project-visual {
   background:
     radial-gradient(circle at 50% 50%, #ff6b24 0 2.5%, #b8420c 3% 7%, rgba(255, 107, 36, 0.14) 8% 26%, transparent 32%),

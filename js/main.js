@@ -227,16 +227,22 @@ function initProjectsAndModal() {
 
   if (!listEl) return;
 
-  // Render 7 verified projects in f:\ui ux alternating editorial grid
+  // Render verified projects in f:\ui ux alternating editorial grid
   listEl.innerHTML = PORTFOLIO_DATA.projects
-    .map(
-      (p) => `
+    .map((p) => {
+      const statusClass =
+        p.status === "INCOMPLETE"
+          ? " incomplete"
+          : p.number === "01"
+          ? " featured"
+          : "";
+      return `
     <article class="project reveal is-visible" data-project-id="${escapeHtml(p.id)}" data-category="${escapeHtml(p.category)}">
       <div class="project-image ${escapeHtml(p.visualKind)}" role="button" tabindex="0" aria-haspopup="dialog" aria-label="Open case study for ${escapeHtml(p.title)}">
         <span class="project-no">${escapeHtml(p.number)}</span>
         <div class="project-visual"></div>
         <span class="project-year-tag">${escapeHtml(p.categoryLabel)} · ${escapeHtml(p.year)}</span>
-        <span class="status${p.number === "01" ? " featured" : ""}">${escapeHtml(p.status)}</span>
+        <span class="status${statusClass}">${escapeHtml(p.status)}</span>
       </div>
 
       <div class="project-info">
@@ -250,8 +256,8 @@ function initProjectsAndModal() {
         </button>
       </div>
     </article>
-  `
-    )
+  `;
+    })
     .join("");
 
   // Attach modal triggers to each card image & CTA button
