@@ -1,352 +1,274 @@
 /**
  * projects-data.js
- * Comprehensive portfolio data strictly verified from Durgesh (Dev) Sonar's official resume
- * Designed for the "Obsidian Orange / Cinematic Universe" UI/UX specification
+ * Verified portfolio dataset for Durgesh (Dev) Sonar
+ * Tailored for the Editorial Chrome & Obsidian Orange UI system
  */
 
 const PORTFOLIO_DATA = {
   profile: {
     name: "Durgesh (Dev) Sonar",
-    shortName: "Durgesh",
+    shortName: "Durgesh Sonar",
     headline: "Curious mind. Creative code. Limitless possibilities.",
-    tagline: "B.Tech CSE (AI & ML) Student | Aspiring Business Analyst | IoT & Technology Enthusiast",
+    tagline: "B.Tech CSE (AI & ML) Student · Aspiring Business Analyst · IoT & Systems Builder",
     location: "Sandip University, Nashik, Maharashtra, India",
     email: "durgesh401td@gmail.com",
     github: "https://github.com/durgesh401td-rgb",
     linkedin: "https://www.linkedin.com/in/durgesh-sonar-441231389/",
-    status: "Open to internships and opportunities",
-    bio: "Motivated B.Tech Computer Science & Engineering (AI & ML) student with hands-on exposure to Python, C/C++, IoT and ESP8266-based projects, along with Business Analytics learning through MyCaptain. Builds and ships independent projects spanning IoT, AI-assisted tools and browser-based interactive apps, published openly on GitHub. Demonstrated problem-solving, teamwork and leadership through academic and project activities, backed by 6 months of practical work experience at Blinkit as a Picker-Packer.",
-    metrics: [
-      { label: "Academic Standing", value: "B.Tech AI & ML", detail: "Sandip University, Nashik" },
-      { label: "Shipped Projects", value: "7+ Practical", detail: "IoT, AI, Web & Games" },
-      { label: "Work Experience", value: "6 Months", detail: "Blinkit Fulfillment Center" },
-      { label: "Certification", value: "Business Analytics", detail: "MyCaptain · Jan 2026" }
-    ]
+    status: "Open to internships and meaningful collaborations"
   },
 
-  // 7 Verified Projects with complete 11-point Case Study Hierarchy
+  // 7 Verified Projects with Editorial Artwork Keys & 11-Part Case Study Breakdown
   projects: [
     {
       id: "aura-assistant",
-      title: "AI Voice Assistant — 'Aura'",
+      number: "01",
+      title: "AI Voice Assistant — \"Aura\"",
       category: "ai",
-      status: "Completed",
-      badge: "FEATURED AI",
+      categoryLabel: "AI & AGENT SYSTEMS",
+      status: "COMPLETED",
+      badge: "01 · AI AGENT",
       year: "2026",
-      shortSummary: "Voice-enabled autonomous desktop AI assistant for Windows, powered by Google's Gemini multimodal models and an agentic ReAct loop for reasoning and multi-step task execution.",
-      image: "assets/images/project-aura.svg",
+      visualKind: "aura",
+      shortSummary: "Autonomous voice-enabled desktop AI assistant for Windows, powered by Google's Gemini multimodal models and an agentic ReAct loop for reasoning and multi-step execution.",
       github: "https://github.com/durgesh401td-rgb",
       liveDemo: "https://github.com/durgesh401td-rgb",
-      technologies: ["Python", "Google Gemini API", "ReAct Agent", "Voice AI", "Win32 Automation"],
+      technologies: ["Python", "Google Gemini API", "ReAct Agent", "Voice AI", "Win32"],
       caseStudy: {
-        overview: "Aura is an autonomous, voice-driven desktop intelligence designed for Windows. Unlike simple keyword-matching voice bots, Aura utilizes Google's Gemini multimodal model orchestrated through an agentic ReAct (Reasoning + Acting) loop to plan, analyze desktop context, and execute complex workflows hands-free.",
-        problem: "Traditional voice assistants rely on rigid rule-based command syntax, failing whenever user requests require multi-step reasoning, dynamic desktop context analysis, or error self-correction.",
-        goal: "Build an autonomous AI agent capable of understanding conversational intent, reasoning through task decomposition, taking actions on Windows (file operations, browser lookup, system control), and providing spoken audio feedback.",
-        role: "Sole AI & Software Engineer — architected the ReAct loop, integrated Gemini API, configured microphone input streaming, and engineered system automation tools.",
-        process: "Requirement analysis → Google Gemini multimodal prompt engineering → Voice capture via SpeechRecognition → Agentic ReAct decision engine → Win32 API system tool hooks → Spoken audio synthesis output.",
-        architecture: "Audio Input (SpeechRecognition) → Text Transcription → Agentic ReAct Engine (Google Gemini 1.5 Pro/Flash) → Tool Execution Dispatcher (OS, Browser, Shell) → Speech Synthesis Output (pyttsx3/TTS).",
-        technologies: ["Python 3.10+", "Google Gemini API", "ReAct Loop", "SpeechRecognition", "pyttsx3", "Win32 API"],
-        challenges: "Managing latency during multi-turn ReAct loops and preventing hallucinated tool arguments. Resolved by implementing strict structured output schema validation and prompt-level tool boundary definitions.",
-        outcome: "Created a functional, highly responsive autonomous assistant that handles complex commands such as 'Find my latest assignment PDF, summarize it, and read out the key points' entirely hands-free.",
-        lessons: "Agentic ReAct loops require robust tool schema boundaries and exception handlers to avoid infinite loops during multi-step desktop reasoning."
+        overview: "Aura is an autonomous, voice-driven desktop intelligence built for Windows. Unlike simple keyword-matching bots, Aura uses Google's Gemini multimodal model inside an agentic ReAct (Reasoning + Acting) loop to decompose intent, inspect desktop context, and run multi-step workflows hands-free.",
+        problem: "Traditional voice assistants rely on brittle rule-based command syntax and break whenever requests need multi-step reasoning, dynamic desktop context, or recovery from tool errors.",
+        goal: "Build an autonomous AI agent that interprets natural conversational intent, plans tool actions across Windows (files, browser lookups, OS tasks), and delivers clear spoken feedback.",
+        role: "Sole AI & Software Engineer — designed the ReAct decision loop, integrated Google Gemini API, engineered SpeechRecognition streaming, and built OS tool hooks.",
+        process: "Requirement analysis → Multimodal prompt architecture → Continuous voice capture → ReAct reasoning dispatcher → Win32 automation handlers → Spoken TTS feedback.",
+        architecture: "Audio Input (SpeechRecognition) → Transcription → ReAct Engine (Google Gemini) → Tool Execution Dispatcher (OS, Files, Browser) → Speech Synthesis (pyttsx3 / TTS).",
+        challenges: "Managing latency across multi-turn ReAct steps and preventing malformed tool calls. Solved via strict structured output schemas and bounded tool-retry guards.",
+        outcome: "Delivered a responsive hands-free assistant capable of chaining tasks such as locating documents, summarizing key points, and reading results aloud.",
+        lessons: "Agentic ReAct loops depend on strict tool schemas, bounded iteration guards, and graceful fallbacks to avoid infinite reasoning cycles."
       }
     },
     {
       id: "plant-monitoring",
+      number: "02",
       title: "Smart Plant Monitoring System using IoT",
       category: "iot",
-      status: "Completed",
-      badge: "IOT HARDWARE",
+      categoryLabel: "IOT TELEMETRY",
+      status: "COMPLETED",
+      badge: "02 · IOT TELEMETRY",
       year: "2025",
-      shortSummary: "ESP8266-powered smart agricultural telemetry system monitoring soil moisture, temperature, and ambient humidity with automated alerts.",
-      image: "assets/images/project-plant-iot.png",
-      fallbackImage: "assets/images/project-plant-iot.svg",
+      visualKind: "plant",
+      shortSummary: "Connected ESP8266 telemetry node observing soil moisture, ambient temperature, and humidity in real time to support smarter irrigation and plant care.",
       github: "https://github.com/durgesh401td-rgb",
       liveDemo: "https://github.com/durgesh401td-rgb",
-      technologies: ["ESP8266", "IoT", "C++", "Soil Sensors", "DHT11", "Automation"],
+      technologies: ["ESP8266", "C++", "Soil Sensors", "DHT11", "Telemetry"],
       caseStudy: {
-        overview: "An automated IoT environmental monitoring station for domestic plants and greenhouse beds. Using an ESP8266 Wi-Fi microcontroller and analog/digital sensors, it monitors soil moisture levels, ambient air temperature, and humidity in real time, triggering timely alerts before plants experience moisture stress.",
-        problem: "Overwatering and severe dehydration are the leading causes of plant mortality in indoor and greenhouse environments due to irregular manual checking.",
-        goal: "Engineer an energy-efficient, wireless IoT telemetry node that continuously measures vital soil parameters and alerts caregivers via local RGB indicators and network telemetry.",
-        role: "Hardware & Firmware Developer — wired ESP8266 microcontroller, calibrated soil capacitive probes, programmed ADC readings in C++, and established Wi-Fi telemetry.",
-        process: "Breadboard prototyping → Sensor calibration (capacitive soil probe + DHT11) → ESP8266 ADC sampling routines in C++ → Power optimization via GPIO gating → HTTP telemetry dispatch.",
-        architecture: "Hardware Node (ESP8266 + Soil Hygrometer + DHT11 Temp/Humidity) → Local Threshold Logic → Local LED/Buzzer Alarm → Wi-Fi HTTP Telemetry Stream → Web/Mobile Dashboard.",
-        technologies: ["ESP8266 NodeMCU", "C++ / Arduino IDE", "Soil Hygrometer", "DHT11 Sensor", "Wi-Fi HTTP Client"],
-        challenges: "Analog sensor corrosion from continuous electrical bias in moist soil. Solved by powering the sensor probe only during active measurement read cycles via an ESP8266 digital GPIO pin.",
-        outcome: "Demonstrated reliable, real-time plant telemetry with accurate threshold notifications, significantly reducing water consumption while maintaining optimal soil moisture.",
-        lessons: "Continuous DC bias accelerates electrolytic sensor corrosion in moist soil; powering probes intermittently via microcontroller GPIO pins extends hardware lifespan dramatically."
+        overview: "An automated IoT environmental monitoring station for indoor plants and greenhouse beds. Powered by an ESP8266 Wi-Fi microcontroller and analog/digital sensors, it continuously measures soil hydration, temperature, and humidity and surfaces actionable alerts before stress occurs.",
+        problem: "Overwatering and unnoticed dehydration remain primary causes of plant loss in indoor and small greenhouse setups when monitoring is manual and irregular.",
+        goal: "Engineer a low-power wireless telemetry node that samples vital plant metrics reliably and notifies caregivers via local indicators and HTTP telemetry.",
+        role: "Hardware & Firmware Developer — wired the ESP8266 circuit, calibrated soil capacitive probes, programmed C++ ADC sampling, and configured Wi-Fi reporting.",
+        process: "Breadboard prototyping → Capacitive probe & DHT11 calibration → C++ ADC sampling firmware → GPIO sensor power gating → Wi-Fi HTTP telemetry dispatch.",
+        architecture: "ESP8266 Node + Soil Moisture Probe + DHT11 → Threshold State Machine → Local LED/Buzzer Alert + Wi-Fi HTTP Telemetry Stream.",
+        challenges: "Electrolytic corrosion on analog soil probes under constant DC voltage. Solved by switching probe power through a digital GPIO pin enabled only during sampling windows.",
+        outcome: "Achieved stable live plant telemetry with timely moisture warnings, reducing wasted water while keeping soil hydration inside target ranges.",
+        lessons: "Intermittent GPIO power gating dramatically extends capacitive/resistive probe longevity in damp soil environments."
       }
     },
     {
       id: "smart-lighting",
+      number: "03",
       title: "IoT Smart Lighting & Distance Alert System",
       category: "iot",
-      status: "Completed",
-      badge: "EMBEDDED",
+      categoryLabel: "EMBEDDED COMPUTING",
+      status: "COMPLETED",
+      badge: "03 · EMBEDDED",
       year: "2025",
-      shortSummary: "Dual-function automated lighting and proximity detection system utilizing ultrasonic sensors, LDR ambient detection, and ESP8266 microcontrollers.",
-      image: "assets/images/project-smart-lighting.png",
-      fallbackImage: "assets/images/project-smart-lighting.svg",
+      visualKind: "light",
+      shortSummary: "Intelligent physical-computing unit pairing ultrasonic proximity sensing (HC-SR04) and LDR ambient light detection on ESP8266 for adaptive illumination and hazard alerts.",
       github: "https://github.com/durgesh401td-rgb",
       liveDemo: "https://github.com/durgesh401td-rgb",
-      technologies: ["ESP8266", "HC-SR04 Ultrasonic", "LDR Sensor", "RGB LED", "C++"],
+      technologies: ["ESP8266", "HC-SR04", "LDR Sensor", "RGB LED", "C++"],
       caseStudy: {
-        overview: "An intelligent lighting and proximity alert hardware system designed for smart buildings and workspace ergonomics. It combines ambient light sensing with ultrasonic proximity detection to automatically illuminate workspaces only when occupants are near in dim environments, while sounding audible/visual distance alerts.",
-        problem: "Wasted energy from lighting unoccupied spaces and lack of real-time obstacle/proximity alerts in modern desktop and accessibility workstations.",
-        goal: "Develop an automated hardware module combining ambient light thresholds (LDR) with time-of-flight ultrasonic distance calculations (HC-SR04) for adaptive lighting and warning alerts.",
-        role: "Embedded Systems Developer — calculated sensor trigger timings, wrote non-blocking interrupt routines in C++, and assembled the circuit board.",
-        process: "Circuit layout design → HC-SR04 ultrasonic echo timing code → LDR ambient light threshold tuning → Hysteresis filter implementation → Non-blocking PWM LED driver.",
-        architecture: "Sensors (LDR light meter + HC-SR04 Ultrasonic) → ESP8266 Microcontroller → Algorithmic Distance & Ambient Calculation → PWM-driven RGB Lighting & Buzzer Alert.",
-        technologies: ["ESP8266", "HC-SR04 Ultrasonic", "LDR Sensor", "RGB LED", "C++", "PWM Control"],
-        challenges: "Ultrasonic bounce anomalies and ambient light flicker. Resolved by applying software sliding-window smoothing filters and hysteresis thresholds on light transitions.",
-        outcome: "Successfully achieved automated power-saving illumination and instantaneous distance hazard warnings within 2cm–400cm precision.",
-        lessons: "Sensor debounce and hysteresis thresholds are essential to prevent rapid light flickering around the ambient dusk threshold."
+        overview: "A dual-purpose smart workspace and proximity alert device engineered around an ESP8266 microcontroller. It fuses ambient darkness detection (LDR) with ultrasonic rangefinding (HC-SR04) to trigger adaptive RGB illumination only when occupied in low light, while alerting users to close obstacles.",
+        problem: "Unnecessary energy draw from continuously lit desks paired with a lack of real-time close-range proximity feedback in compact workspaces.",
+        goal: "Combine optical LDR thresholds with time-of-flight ultrasonic ranging in non-blocking C++ firmware for responsive, flicker-free lighting and distance alerts.",
+        role: "Embedded Systems Developer — engineered sensor timing routines, wrote non-blocking C++ firmware, calibrated hysteresis thresholds, and assembled hardware.",
+        process: "Circuit schematic → Ultrasonic echo timing → LDR lux threshold calibration → Sliding-window smoothing & hysteresis → PWM RGB lighting control.",
+        architecture: "LDR + HC-SR04 Ultrasonic → ESP8266 Microcontroller → Sliding-Window Filter & Hysteresis Logic → PWM RGB Illumination & Proximity Buzzer.",
+        challenges: "Ultrasonic echo noise and dusk light flicker near threshold boundaries. Resolved via moving-average distance filtering and software hysteresis bands.",
+        outcome: "Delivered reliable adaptive illumination and instantaneous obstacle warning alerts across a 2cm–400cm ultrasonic operating envelope.",
+        lessons: "Hysteresis bands and sliding-window smoothing are essential whenever analog light sensors drive visual outputs."
       }
     },
     {
       id: "smarttrack",
+      number: "04",
       title: "SmartTrack — Expense & Investment Tracker",
       category: "web",
-      status: "Completed",
-      badge: "WEB & ANALYTICS",
+      categoryLabel: "FINANCE & CLOUD",
+      status: "COMPLETED",
+      badge: "04 · WEB & ANALYTICS",
       year: "2025",
-      shortSummary: "Personal finance and investment dashboard featuring interactive compound-growth calculators and real-time Google Sheets backend persistence.",
-      image: "assets/images/project-smarttrack.svg",
+      visualKind: "track",
+      shortSummary: "Responsive personal finance portal with interactive compound-growth forecasting calculators and serverless real-time persistence powered by Google Apps Script and Sheets.",
       github: "https://github.com/durgesh401td-rgb",
       liveDemo: "https://github.com/durgesh401td-rgb",
-      technologies: ["JavaScript", "HTML5", "CSS3", "Google Apps Script", "Google Sheets API"],
+      technologies: ["JavaScript", "HTML5", "Google Apps Script", "Sheets API"],
       caseStudy: {
-        overview: "SmartTrack is a responsive personal finance management dashboard designed to track everyday expenditures, categorize income streams, and model long-term investment compound returns without requiring complex database infrastructure.",
-        problem: "Users often avoid budgeting apps that require expensive subscriptions, complicated setups, or storing sensitive financial data on third-party opaque servers.",
-        goal: "Create a lightweight, zero-cost, private personal finance tracker that synchronizes transactions directly into the user's private Google Sheet via serverless Google Apps Script REST endpoints.",
-        role: "Full-Stack Developer — built the web client, structured financial data models, coded Apps Script web endpoints, and implemented interactive interest forecasting charts.",
-        process: "Financial metric wireframing → Compound interest calculation engine → Google Apps Script serverless REST API → Google Sheets database integration → Responsive UI styling.",
-        architecture: "Vanilla JS / HTML5 UI → Fetch API REST Calls → Google Apps Script Web App Endpoint → Google Sheets Database + Client-side Compound Growth Calculator.",
-        technologies: ["JavaScript (ES6+)", "HTML5 Semantic", "CSS3 Flex/Grid", "Google Apps Script", "Google Sheets API"],
-        challenges: "CORS handling and authentication with Google Apps Script web apps. Resolved by configuring redirect-following POST request handlers and JSONP fallback structures.",
-        outcome: "Delivered a snappy, private, and customizable financial dashboard that empowers users to monitor spending trends and project wealth accumulation effortlessly.",
-        lessons: "Google Apps Script redirects require careful redirect-handling in fetch queries; client-side caching ensures snappy UI performance regardless of spreadsheet sync latency."
+        overview: "SmartTrack is a lightweight personal finance dashboard designed to log daily cashflows, categorize expenses, and model long-term compound investment returns while storing every record in a private, user-owned Google Sheet.",
+        problem: "Many budgeting apps demand recurring fees, lock financial history inside proprietary silos, or require complex backend provisioning.",
+        goal: "Create a zero-cost, privacy-respecting web portal backed seamlessly by serverless Google Apps Script endpoints and Google Sheets.",
+        role: "Full-Stack Developer — built the frontend ledger interface, programmed compound growth formulas, and wrote the Google Apps Script REST sync layer.",
+        process: "Cashflow model definition → Compound return engine → Google Apps Script web endpoint → Asynchronous Fetch sync → Responsive ledger styling.",
+        architecture: "Browser Client (HTML/CSS/JS) → Fetch REST Payloads → Google Apps Script Web App → Google Sheets Ledger + Client Compound Calculator.",
+        challenges: "Handling Google Apps Script HTTP 302 redirects and CORS constraints cleanly from browser Fetch requests. Resolved with redirect-aware payload handling and optimistic UI caching.",
+        outcome: "Shipped a responsive, private wealth and expense portal combining zero server maintenance with spreadsheet portability.",
+        lessons: "Optimistic UI state paired with asynchronous spreadsheet writes keeps financial interfaces instantaneous even on slower cloud endpoints."
       }
     },
     {
       id: "ai-resume-builder",
+      number: "05",
       title: "AI Resume Builder",
       category: "web",
-      status: "Completed",
-      badge: "FULL STACK WEB",
+      categoryLabel: "TYPOGRAPHY & ENGINE",
+      status: "COMPLETED",
+      badge: "05 · DOCUMENT ENGINE",
       year: "2025",
-      shortSummary: "Client-side interactive web tool that transforms user inputs into professionally formatted, ATS-friendly resumes with instant print styling.",
-      image: "assets/images/project-resume-builder.svg",
+      visualKind: "type",
+      shortSummary: "Client-side web application converting structured student and career details into clean, ATS-compliant resumes with real-time live preview and vector PDF print styling.",
       github: "https://github.com/durgesh401td-rgb",
       liveDemo: "https://github.com/durgesh401td-rgb",
-      technologies: ["HTML5", "CSS3", "JavaScript", "DOM Engine", "Print CSS"],
+      technologies: ["HTML5", "CSS3", "JavaScript", "Print CSS Engine"],
       caseStudy: {
-        overview: "A streamlined web application that allows students and job seekers to assemble polished, industry-standard resumes in minutes. Features live side-by-side editing, customizable section layouts, and strict ATS-friendly typography with 1-click PDF export.",
-        problem: "Job seekers struggle with cumbersome word processor templates that break formatting during export or fail automated Applicant Tracking System (ATS) parsers.",
-        goal: "Engineer a high-speed, client-side resume builder that updates the formatted document preview in real time and renders pixel-perfect printed A4 pages.",
-        role: "Frontend Engineer — designed the dynamic reactive form inputs, state synchronization engine, and print-optimized stylesheet.",
-        process: "ATS guideline research → Dynamic multi-step form architecture → Live side-by-side preview engine → CSS paged media print stylesheet tuning → Cross-browser vector PDF testing.",
-        architecture: "Reactive Form Controls → JavaScript State Model → Live HTML Template Renderer → CSS Media Print Pagination & Clean Vector PDF Export.",
-        technologies: ["HTML5", "CSS3", "JavaScript (ES6+)", "DOM Manipulation", "@media print Engine"],
-        challenges: "Ensuring identical rendering between browser preview and printed PDF page boundaries. Solved using strict page-break CSS properties and mm/pt print media queries.",
-        outcome: "Created an intuitive, zero-dependency builder that formats resumes cleanly, saving users hours of formatting frustration.",
-        lessons: "Standardizing CSS units to millimeters (mm) and points (pt) inside @media print guarantees exact 1-page bounds matching printed paper standards."
+        overview: "A fast, distraction-free web tool enabling students and early-career engineers to compose structured, ATS-friendly resumes. Users enter education, skills, projects, and experience into reactive panels while previewing the live formatted document.",
+        problem: "Traditional word processors frequently corrupt margins during export and introduce multi-column artifacts that confuse Applicant Tracking System (ATS) parsers.",
+        goal: "Engineer a pure client-side formatter with live two-way state synchronization and exact A4 print media pagination.",
+        role: "Frontend Engineer — architected reactive form state binding, structured HTML document templates, and calibrated A4 print stylesheets.",
+        process: "ATS parsing research → Structured JSON form state → Live DOM template projection → @media print page-break tuning → Vector PDF testing.",
+        architecture: "Reactive Form Inputs → Client State Object → Live Document Renderer → @media print A4 Pagination → Browser Vector PDF Output.",
+        challenges: "Aligning screen preview typography with printed A4 PDF output across browsers. Solved by locking print rules to millimeter and point dimensions.",
+        outcome: "Produced a clean, dependency-free resume authoring tool that exports crisp, recruiter-ready single-page PDFs in one click.",
+        lessons: "Explicit @page margin and break-inside CSS rules eliminate unpredictable page-split bugs across Chromium and Firefox print engines."
       }
     },
     {
       id: "distance-measurement",
+      number: "06",
       title: "Distance Measurement System",
       category: "iot",
-      status: "Completed",
-      badge: "MICROCONTROLLER",
+      categoryLabel: "WIRELESS SENSING",
+      status: "COMPLETED",
+      badge: "06 · INSTRUMENT",
       year: "2024",
-      shortSummary: "Accurate ultrasonic distance measurement platform with Arduino signal processing and wireless ESP8266 telemetry.",
-      image: "assets/images/project-distance.svg",
+      visualKind: "distance",
+      shortSummary: "Ultrasonic rangefinder built on Arduino and ESP8266 — capturing microsecond echo pulse timing for local LCD readout and wireless Wi-Fi telemetry bridging.",
       github: "https://github.com/durgesh401td-rgb",
       liveDemo: "https://github.com/durgesh401td-rgb",
-      technologies: ["C++", "Arduino", "ESP8266", "Ultrasonic Sensor", "I2C LCD"],
+      technologies: ["C++", "Arduino", "ESP8266", "HC-SR04", "I2C LCD"],
       caseStudy: {
-        overview: "A precision distance calculation and telemetry instrument using pulse timing from ultrasonic transducers. The system measures physical distances down to millimeter accuracy, displaying data on a local I2C display while relaying measurements wirelessly over Wi-Fi via an ESP8266 module.",
-        problem: "Manual distance measurement in hazardous or confined spaces is dangerous and inefficient, necessitating wireless telemetry.",
-        goal: "Build a self-calibrating distance meter capable of accurate measurement across variable temperatures and transmitting data to remote observers.",
-        role: "Embedded Hardware Programmer — calibrated sound velocity formulas in C++, managed I2C communication, and linked the Arduino to ESP8266 serial streams.",
-        process: "Ultrasonic transducer physics calculation → Arduino ATmega328P pulse timing code → I2C 16x2 LCD bus integration → UART serial bridge to ESP8266 → Wireless distance transmission.",
-        architecture: "HC-SR04 Transducer → Arduino ATmega328P (Microsecond timing) → I2C 16x2 LCD Display → UART Serial Bridge → ESP8266 Wi-Fi Telemetry.",
-        technologies: ["C++", "Arduino ATmega328P", "ESP8266", "HC-SR04 Transducer", "I2C LiquidCrystal"],
-        challenges: "Microsecond timing precision on Arduino while concurrently driving I2C display updates. Solved by decoupling timing-critical pulse calculations from slower display refresh loops.",
-        outcome: "Engineered a robust, portable measurement tool providing instantaneous readouts with high stability across indoor test environments.",
-        lessons: "Sound velocity varies with air temperature; compensating distance math with ambient temperature readings improves measurement accuracy."
+        overview: "A compact hardware telemetry instrument using ultrasonic pulse time-of-flight measurements to calculate physical distance, render immediate local feedback on an I2C LCD, and forward readings over Wi-Fi via an ESP8266 transceiver.",
+        problem: "Taking manual distance measurements inside tight enclosures or test rigs is cumbersome and prevents continuous remote logging.",
+        goal: "Separate real-time microsecond ultrasonic pulse capture on Arduino from serial LCD updates and wireless ESP8266 transmission.",
+        role: "Embedded Hardware Programmer — calibrated speed-of-sound conversion formulas, integrated I2C LCD output, and bridged UART telemetry to ESP8266.",
+        process: "Transducer physics modeling → Arduino pulseIn timing → I2C 16x2 LCD integration → UART serial protocol → ESP8266 wireless forwarding.",
+        architecture: "HC-SR04 Sensor → Arduino ATmega328P (Microsecond Timing) → I2C 16x2 LCD + UART Bridge → ESP8266 Wi-Fi Telemetry.",
+        challenges: "Preventing slow I2C character screen refreshes from skewing microsecond acoustic pulse windows. Solved by decoupling measurement intervals from display updates.",
+        outcome: "Built a reliable portable distance sensor outputting crisp local readings and steady wireless telemetry.",
+        lessons: "Decoupling tight hardware timing loops from serial I/O refreshes preserves sensor repeatability and responsiveness."
       }
     },
     {
       id: "car-racing-game",
+      number: "07",
       title: "Gesture-Controlled 3D Car Racing Game",
       category: "web",
-      status: "Completed",
-      badge: "CREATIVE 3D",
+      categoryLabel: "WEBGL & VISION",
+      status: "COMPLETED",
+      badge: "07 · 3D & VISION",
       year: "2024",
-      shortSummary: "Interactive 3D browser racing game featuring real-time webcam hand tracking with MediaPipe and immersive Three.js physics.",
-      image: "assets/images/project-racing.svg",
+      visualKind: "racing",
+      shortSummary: "Infinite 3D WebGL arcade racer featuring Solar Highway visuals, Knockout Elimination mode, explosion particles, and real-time webcam hand steering via MediaPipe.",
       github: "https://github.com/durgesh401td-rgb",
       liveDemo: "https://github.com/durgesh401td-rgb",
-      technologies: ["JavaScript", "Three.js", "MediaPipe", "Computer Vision", "WebGL"],
+      technologies: ["JavaScript", "Three.js", "MediaPipe", "WebGL"],
       caseStudy: {
-        overview: "A cutting-edge interactive web game combining WebGL 3D graphics with computer vision. Players steer an agile race car down an infinite neon highway by tilting their real hands in front of their webcam, completely bypassing traditional keyboard or touch inputs.",
-        problem: "Traditional browser games feel disconnected from real-world natural human interactions and rarely take advantage of modern on-device machine learning.",
-        goal: "Demonstrate that modern browser APIs and lightweight AI pipelines can deliver latency-free, gesture-driven 3D interactive entertainment directly on standard consumer webcams.",
-        role: "Game & Vision Developer — implemented Three.js camera/lighting/mesh rendering, integrated MediaPipe Hand Landmark detection, and mapped spatial coordinates to vehicle physics.",
-        process: "Three.js 3D scene setup (lighting, infinite track, vehicle mesh) → MediaPipe hand tracking pipeline integration → Landmark angle calculation → Vehicle physics interpolation → Explosion particle effects.",
-        architecture: "Webcam Stream → MediaPipe Hand Landmark Detection (TensorFlow.js/WASM) → Gesture Angle Computation → Three.js Vehicle Physics Loop → Dynamic Particle & Audio Effects.",
-        technologies: ["JavaScript (ES6+)", "Three.js", "MediaPipe Hands", "WebGL Shaders", "Web Audio API"],
-        challenges: "Maintaining steady 60 FPS while running real-time vision inference on camera frames. Solved by downsampling webcam frames to 320x240 for AI processing and interpolating vehicle steering angles smoothly.",
-        outcome: "Created an exhilarating, viral 3D arcade experience that wows users with responsive hands-free control and explosive visual feedback.",
-        lessons: "Downsampling webcam input frames to 320x240 for on-device AI inference preserves a solid 60 FPS in WebGL rendering loops."
+        overview: "An interactive browser racing game fusing real-time Three.js 3D rendering with on-device MediaPipe hand tracking. Players tilt and gesture naturally in front of their webcam to steer down a stylized Solar Highway with Knockout Elimination mechanics and particle explosions.",
+        problem: "Standard browser games remain tied to keyboard or touch controls instead of leveraging modern client-side computer vision.",
+        goal: "Deliver smooth 60 FPS WebGL gameplay driven simultaneously by real-time webcam hand landmark inference.",
+        role: "Game & Vision Developer — engineered the Three.js scene, vehicle physics, Knockout Elimination loop, explosion particles, and MediaPipe steering bridge.",
+        process: "Three.js highway & lighting scene → MediaPipe Hand Landmarker integration → Angle-to-steering mapping → Knockout game rules → Particle effects.",
+        architecture: "Webcam Feed (320x240) → MediaPipe Hand Landmarks → Steering Vector Filter → Three.js Physics & 60 FPS Render Loop.",
+        challenges: "Maintaining fluid 60 FPS rendering while evaluating computer vision frames every tick. Solved by downsampling vision input frames and smoothly interpolating steering velocity.",
+        outcome: "Shipped a memorable, touchless 3D browser arcade experience showcasing practical on-device ML paired with WebGL.",
+        lessons: "Decoupling vision inference resolution from canvas display resolution preserves silky 60 FPS gameplay across standard laptops."
       }
     }
   ],
 
-  // Skills Constellation & Categorized List (Strictly from verified resume)
-  skills: [
-    {
-      category: "Programming Languages",
-      icon: "code",
-      items: [
-        { name: "Python", level: "Core Language", detail: "AI assistants, automation scripting, data processing" },
-        { name: "C++", level: "Systems & Embedded", detail: "Microcontroller logic, high-performance logic, algorithms" },
-        { name: "C", level: "Foundational", detail: "Low-level memory management, hardware control, procedural programming" },
-        { name: "JavaScript (ES6+)", level: "Interactive Web", detail: "Modern DOM manipulation, async APIs, WebGL integration" }
-      ]
-    },
-    {
-      category: "Artificial Intelligence & Vision",
-      icon: "cpu",
-      items: [
-        { name: "Google Gemini API", level: "GenAI & Multimodal", detail: "Autonomous agent prompt engineering, multimodal reasoning" },
-        { name: "MediaPipe", level: "Computer Vision", detail: "Real-time hand tracking and biometric landmark detection" },
-        { name: "ReAct Agent Frameworks", level: "Agentic Systems", detail: "Multi-step reasoning and dynamic tool execution" }
-      ]
-    },
-    {
-      category: "Web & Graphics Technologies",
-      icon: "globe",
-      items: [
-        { name: "Three.js & WebGL", level: "3D Rendering", detail: "Particle engines, 3D meshes, scene lighting, shaders" },
-        { name: "HTML5 Semantic Markup", level: "Modern Web", detail: "Accessible landmark architecture, SEO standards" },
-        { name: "CSS3 & Modern Layouts", level: "Responsive Styling", detail: "Glassmorphism, CSS Grid/Flexbox, animations, print styling" }
-      ]
-    },
-    {
-      category: "Hardware & IoT Systems",
-      icon: "hard-drive",
-      items: [
-        { name: "ESP8266 Microcontroller", level: "IoT Wireless", detail: "Wi-Fi telemetry, GPIO sensor integration, HTTP requests" },
-        { name: "Arduino ATmega", level: "Embedded Prototyping", detail: "Microsecond pulse timing, analog conversions, serial communication" },
-        { name: "Sensors & Actuators", level: "Hardware I/O", detail: "Ultrasonic HC-SR04, LDR light meters, soil moisture probes, RGB LEDs" }
-      ]
-    },
-    {
-      category: "Developer Tools & Platforms",
-      icon: "tool",
-      items: [
-        { name: "Git & GitHub", level: "Version Control", detail: "Repository maintenance, branching, open source collaboration" },
-        { name: "VS Code & MSYS2", level: "Development Toolchains", detail: "Compiler pipelines, C/C++ build chains, extensions" },
-        { name: "Google Apps Script", level: "Cloud Automation", detail: "Serverless web endpoints, spreadsheet database automation" }
-      ]
-    },
-    {
-      category: "Business & Analytical Skills",
-      icon: "trending-up",
-      items: [
-        { name: "Business Analytics", level: "Certified by MyCaptain", detail: "Market research, data-driven strategy, problem framing" },
-        { name: "Project Leadership", level: "Academic & Professional", detail: "Team coordination, technical presentations, problem breakdown" },
-        { name: "Operational Discipline", level: "Fulfillment & Supply Chain", detail: "High-accuracy inventory processing, fast-paced workflows" }
-      ]
-    }
+  // Constellation Nodes (for 02 / CAPABILITIES interactive map)
+  constellationSkills: [
+    { id: "python", name: "Python", type: "Programming", level: "Core Language", detail: "AI assistants (Aura), ReAct loops, automation scripting & data workflows", x: 22, y: 26, size: "l" },
+    { id: "js", name: "JavaScript", type: "Programming", level: "ES6+ Interactive Web", detail: "Three.js 3D scenes, DOM engines, async APIs & serverless integrations", x: 45, y: 17, size: "m" },
+    { id: "cpp", name: "C / C++", type: "Programming", level: "Systems & Embedded", detail: "Microcontroller firmware, ultrasonic pulse timing & foundational algorithms", x: 69, y: 26, size: "s" },
+    { id: "gemini", name: "Google Gemini API", type: "AI & Vision", level: "Multimodal & Agents", detail: "Multimodal reasoning, tool-use schemas & ReAct desktop automation", x: 76, y: 50, size: "l" },
+    { id: "mediapipe", name: "MediaPipe", type: "AI & Vision", level: "Computer Vision", detail: "Real-time webcam hand-tracking for gesture-controlled 3D gameplay", x: 86, y: 36, size: "s" },
+    { id: "analytics", name: "Business Analytics", type: "Analytics & Ops", level: "MyCaptain Certified", detail: "Market research, data-driven framing & Adeeba Kadri Letter of Appreciation", x: 56, y: 69, size: "m" },
+    { id: "threejs", name: "Three.js / WebGL", type: "Web & 3D", level: "Real-time 3D", detail: "3D highway scenes, lighting, particle explosions & orbital canvases", x: 26, y: 70, size: "m" },
+    { id: "htmlcss", name: "HTML5 / CSS3", type: "Web & 3D", level: "Modern Layout & Print", detail: "Semantic landmarks, CSS Grid, responsive architecture & A4 print engines", x: 39, y: 48, size: "s" },
+    { id: "esp8266", name: "ESP8266 / Arduino", type: "IoT & Hardware", level: "Wireless Telemetry", detail: "NodeMCU Wi-Fi, HC-SR04 ultrasonic, LDR ambient & soil moisture automation", x: 14, y: 49, size: "m" },
+    { id: "appsscript", name: "Apps Script", type: "Tools & Cloud", level: "Serverless Sync", detail: "Google Sheets REST endpoints powering SmartTrack persistence", x: 42, y: 83, size: "s" },
+    { id: "git", name: "Git & VS Code", type: "Tools & Cloud", level: "Dev Toolchains", detail: "GitHub open-source publishing, MSYS2 toolchains & version workflows", x: 82, y: 77, size: "s" }
   ],
 
-  // Work Experience (Verified strictly from resume)
-  experience: [
+  // Full Matrix Categories (for Matrix Toggle in 02 / CAPABILITIES)
+  skillsMatrix: [
     {
-      role: "Picker-Packer",
-      organization: "Blinkit",
-      period: "6 Months",
-      type: "Fulfillment & Operations",
-      highlights: [
-        "Picked and packed customer orders accurately and efficiently in a high-velocity, fast-paced logistics fulfillment center.",
-        "Handled diverse inventory items while maintaining strict quality standards and minimizing order processing time.",
-        "Collaborated seamlessly with warehouse teammates to guarantee smooth shift handoffs and bottleneck-free operations.",
-        "Built practical, lasting discipline in time management, workplace safety, accountability, and operational agility."
+      category: "Programming",
+      items: [
+        { name: "Python", level: "Core Language", detail: "AI agent loops, automation scripts, speech interfaces" },
+        { name: "C & C++", level: "Embedded & Core", detail: "Arduino/ESP8266 firmware, timing logic, MSYS2 builds" },
+        { name: "JavaScript (ES6+)", level: "Interactive Web", detail: "Async Fetch, reactive DOM state, WebGL game loops" }
       ]
     },
     {
-      role: "Academic Technical Coordinator & Developer",
-      organization: "Sandip University, Nashik",
-      period: "Ongoing (Academic Journey)",
-      type: "Student Leadership & Engineering",
-      highlights: [
-        "Coordinated student project sprints in IoT, microcontrollers, and artificial intelligence.",
-        "Organized hands-on peer sessions covering C/C++ compilation, Python agent programming, and WebGL basics.",
-        "Spearheaded end-to-end prototyping for environmental monitoring and embedded distance calculation."
+      category: "AI & Computer Vision",
+      items: [
+        { name: "Google Gemini API", level: "Multimodal AI", detail: "Agentic ReAct reasoning and structured tool execution" },
+        { name: "MediaPipe", level: "Real-Time Vision", detail: "Webcam hand landmark detection and steering vectors" },
+        { name: "Prompt & Schema Design", level: "Agent Reliability", detail: "Bounded tool loops and multimodal task decomposition" }
+      ]
+    },
+    {
+      category: "Web & Graphics",
+      items: [
+        { name: "Three.js & WebGL", level: "3D Environments", detail: "Real-time shaders, particle systems, arcade physics" },
+        { name: "HTML5 Semantic", level: "Accessible Web", detail: "WCAG landmarks, keyboard navigation, native dialogs" },
+        { name: "CSS3 & Print Media", level: "Editorial & PDF", detail: "Responsive grids, custom properties, A4 resume printing" }
+      ]
+    },
+    {
+      category: "IoT & Hardware",
+      items: [
+        { name: "ESP8266 NodeMCU", level: "Wi-Fi Microcontrollers", detail: "Wireless sensor telemetry and GPIO power gating" },
+        { name: "Arduino ATmega", level: "Hardware Prototyping", detail: "Microsecond echo timing, UART serial & I2C displays" },
+        { name: "Sensor Integration", level: "Physical Computing", detail: "HC-SR04 ultrasonic, LDR, DHT11, soil moisture & RGB PWM" }
+      ]
+    },
+    {
+      category: "Tools & Cloud",
+      items: [
+        { name: "Git & GitHub", level: "Open Source Workflow", detail: "7+ repositories published cleanly at github.com/durgesh401td-rgb" },
+        { name: "Google Apps Script", level: "Serverless Backend", detail: "Google Sheets synchronization for financial tracking" },
+        { name: "VS Code & MSYS2", level: "Local Toolchain", detail: "Cross-language debugging and C/C++ build pipelines" }
+      ]
+    },
+    {
+      category: "Business & Operations",
+      items: [
+        { name: "Business Analytics", level: "MyCaptain Certified", detail: "Commended by mentor Adeeba Kadri for analytical framing" },
+        { name: "Fulfillment Operations", level: "6 Mo @ Blinkit", detail: "High-accuracy order picking, packing & deadline discipline" },
+        { name: "Technical Coordination", level: "Sandip University", detail: "Peer IoT/C++ project leadership and collaboration" }
       ]
     }
-  ],
-
-  // Education (Verified strictly from resume)
-  education: [
-    {
-      degree: "Bachelor of Technology (B.Tech)",
-      specialization: "Computer Science & Engineering (Artificial Intelligence & Machine Learning)",
-      institution: "Sandip University, Nashik, Maharashtra",
-      period: "2022 — 2026",
-      status: "Pursuing",
-      description: "Comprehensive engineering curriculum with deep emphasis on Artificial Intelligence, Machine Learning models, Object-Oriented Programming (C++/Java/Python), Microcontroller Embedded Systems, Data Structures, Algorithms, and Software Engineering."
-    }
-  ],
-
-  // Certifications & Achievements (Verified strictly from resume)
-  certifications: [
-    {
-      title: "Business Analytics Certification & Recommendation",
-      issuer: "MyCaptain",
-      mentor: "Adeeba Kadri",
-      date: "January 2026",
-      description: "Completed intensive practical training in Business Analytics fundamentals, market research methodologies, and project management. Awarded an official letter of appreciation by mentor Adeeba Kadri commending curiosity, dedication, and problem-solving excellence.",
-      recognition: "MyCaptain is recognized by the UN Sustainable Development Solutions Network (SDSN) among the Top 50 youth-led solutions in quality education."
-    }
-  ],
-
-  achievements: [
-    {
-      title: "MyCaptain Business Analytics Letter of Appreciation",
-      category: "Professional Recognition",
-      date: "Jan 2026",
-      summary: "Recognized by mentor Adeeba Kadri for outstanding analytical capabilities, proactive participation, and creative problem solving in business analytics."
-    },
-    {
-      title: "Blinkit Operational Excellence",
-      category: "Workplace Performance",
-      date: "6 Months",
-      summary: "Achieved consistent target accuracy in order fulfillment, demonstrating time management and team reliability in high-pressure supply chain operations."
-    },
-    {
-      title: "7 Independent Technical Projects Engineered",
-      category: "Software & Hardware",
-      date: "2024 — 2026",
-      summary: "Authored and published 7 production-grade software and IoT hardware systems on GitHub spanning Voice AI, IoT telemetry, computer vision games, and financial web applications."
-    }
-  ],
-
-  // Apex Assistant Knowledge Base
-  apex: {
-    welcomeMessage: "Greetings! I am Apex, Durgesh's intelligent portfolio assistant. Ask me about Durgesh's projects, technical stack, Blinkit experience, or academic background.",
-    suggestedQuestions: [
-      "Tell me about Durgesh's background",
-      "What are Durgesh's top IoT projects?",
-      "Why should we hire Durgesh?",
-      "How was the AI Assistant 'Aura' built?"
-    ]
-  }
+  ]
 };
 
-// Freeze for integrity
 Object.freeze(PORTFOLIO_DATA);

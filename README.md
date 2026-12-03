@@ -25,17 +25,16 @@
 
 ---
 
-## 🎨 Design System: Obsidian Orange / Cinematic Universe
+## 🎨 Design System: Editorial Chrome & Obsidian Orange
 
-Built in accordance with the official UI/UX design specification:
-- **Brand Wordmark:** “Durgesh (Dev) Sonar”
-- **Atmosphere:** Deep obsidian canvas (`#08090B`) with subtle glowing Orange Nebula radial gradients and floating particle dust.
-- **Hero Centerpiece:** 3D interactive **Digital Planet** wireframe with atmospheric particle ring, mouse-reactive parallax, and pure Canvas fallback.
-- **Global Navigation:** Fixed vertical desktop sidebar with scroll-spy active indicators, sound effects toggle, high-contrast switch, font-scaling controls, and compact mobile drawer.
-- **Interactive Constellation:** 3D/2D interactive skill constellation canvas linking technology nodes with hover glass cards, alongside an accessible grid view.
-- **Curated Projects Gallery:** 3D perspective tilt cards for all 7 verified projects with rich native `<dialog>` full-depth case studies (Overview, Problem, Goal, Role, Architecture, Challenges, Outcomes).
-- **Apex AI Assistant:** Non-intrusive floating assistant at bottom-right providing structured answers on Durgesh's background, IoT projects, and supply-chain experience.
-- **Strict Accessibility:** Automatic adherence to `prefers-reduced-motion: reduce`, keyboard focus traps, skip links, and WCAG AA contrast in both Dark and Light modes.
+Crafted with a high-contrast brutalist-editorial visual system (`#080808` obsidian canvas, `#ff6b24` signature orange, `#bfc3c7` chrome accents):
+- **Brand Monogram:** `DS.` with bold `Manrope` (800), italic `Playfair Display` serif contrast, and `DM Mono` technical labels.
+- **Hero Centerpiece:** Sculptural CSS chrome ring, brushed metallic orb, elliptical orbits, diagonal light streaks, and responsive mouse parallax.
+- **Global Navigation:** Glassmorphic fixed header bar with active scroll-spy tracking, mobile drawer navigation, and direct web/PDF resume access.
+- **02 / Capabilities:** Interactive SVG star constellation map with hover/tap node inspector alongside a toggleable 6-domain Full Matrix grid.
+- **03 / Selected Work:** Alternating editorial split-column showcase for all 7 verified projects featuring custom generative CSS artwork (no stock images), domain filter tabs, and native `<dialog>` 9-part Case Study modals.
+- **04 / Pathway & Contact:** Horizontal-ruled chronological timeline (Sandip University B.Tech AI & ML, Blinkit Operations, MyCaptain Business Analytics) and validated editorial contact form.
+- **Accessibility:** Strict `prefers-reduced-motion: reduce` support, WCAG keyboard navigation, and skip links.
 
 ---
 
