@@ -12,7 +12,7 @@
 | **Location** | Nashik, Maharashtra, India |
 | **GitHub Profile** | [https://github.com/durgesh401td-rgb](https://github.com/durgesh401td-rgb) |
 | **LinkedIn Profile** | [https://www.linkedin.com/in/durgesh-sonar-441231389/](https://www.linkedin.com/in/durgesh-sonar-441231389/) |
-| **Email Address** | [durgesh401td@gmail.com](mailto:durgesh401td@gmail.com) |
+| **Email Address** | [durgeshsonar97@gmail.com](mailto:durgeshsonar97@gmail.com) |
 | **Live Deployment URL** | [https://portfolio-7y8z72l36-durgesh401td-rgb.vercel.app/](https://portfolio-7y8z72l36-durgesh401td-rgb.vercel.app/) |
 | **Target Audience** | Academic Evaluators, Technical Recruiters, Internship Providers, Engineering Mentors |
 | **Date of Submission** | November 2026 |
@@ -114,7 +114,7 @@ Key components include:
 | **🎓 Education** | **B.Tech — Computer Science & Engineering (Artificial Intelligence & Machine Learning)** at **Sandip University, Nashik**. |
 | **💼 Work Experience** | Dedicated timeline card detailing 6 months practical work experience at **Blinkit** as a **Picker-Packer**, plus academic project coordination at Sandip University. |
 | **📄 Resume** | Direct downloadable CV (`assets/resume.pdf`) and standalone printable page (`resume.html`). |
-| **📩 Contact** | Direct email (`durgesh401td@gmail.com`), GitHub link, LinkedIn link, location (Nashik, India), and validated contact form with accessible feedback. |
+| **📩 Contact** | Direct email (`durgeshsonar97@gmail.com`), GitHub link, LinkedIn link, location (Nashik, India), and validated contact form with accessible feedback. |
 | **🌓 Dark / Light Mode** | Persistent theme toggle with zero-FOUC inline script and `localStorage` synchronization. |
 | **🤖 Apex Assistant** | Non-intrusive floating AI assistant launcher at bottom-right providing structured answers on Durgesh's background, IoT systems, and supply-chain work. |
 

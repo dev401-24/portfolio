@@ -11,7 +11,7 @@ const PORTFOLIO_DATA = {
     headline: "Curious mind. Creative code. Limitless possibilities.",
     tagline: "B.Tech CSE (AI & ML) Student · Aspiring Data & Business Analyst · IoT & Systems Builder",
     location: "Sandip University, Nashik, Maharashtra, India",
-    email: "durgesh401td@gmail.com",
+    email: "durgeshsonar97@gmail.com",
     github: "https://github.com/dev401-24",
     linkedin: "https://www.linkedin.com/in/dev-sonar-a32974453?utm_source=share_via&utm_content=profile&utm_medium=member_android",
     status: "Open to internships and meaningful collaborations"

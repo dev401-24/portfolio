@@ -20,7 +20,7 @@
 - **🚀 Live Website (Vercel):** [https://portfolio-durgesh401td-rgb.vercel.app/](https://portfolio-durgesh401td-rgb.vercel.app/)
 - **🐙 GitHub Profile:** [https://github.com/dev401-24](https://github.com/dev401-24)
 - **💼 LinkedIn Profile:** [https://www.linkedin.com/in/dev-sonar-a32974453?utm_source=share_via&utm_content=profile&utm_medium=member_android](https://www.linkedin.com/in/dev-sonar-a32974453?utm_source=share_via&utm_content=profile&utm_medium=member_android)
-- **📧 Email:** [durgesh401td@gmail.com](mailto:durgesh401td@gmail.com)
+- **📧 Email:** [durgeshsonar97@gmail.com](mailto:durgeshsonar97@gmail.com)
 - **📄 Download CV:** [`assets/resume.pdf`](assets/resume.pdf) | [View Printable Resume Webpage](resume.html)
 
 ---

@@ -379,7 +379,7 @@ function initContactForm() {
     }
 
     statusBox.className = "form-status success";
-    statusBox.textContent = `Message noted, ${name}. Feel free to reach out directly at durgesh401td@gmail.com as well.`;
+    statusBox.textContent = `Message noted, ${name}. Feel free to reach out directly at durgeshsonar97@gmail.com as well.`;
     form.reset();
   });
 }
